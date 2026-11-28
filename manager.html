@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SanoPsi Demo · Manager clinică</title>
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="stylesheet" href="assets/css/manager.css">
+</head>
+<body class="app">
+<div id="demo-banner"></div>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="sb-brand">SanoPsi</div>
+    <div class="cab-switch"><label for="cab-select">Cabinet activ</label><select id="cab-select"></select></div>
+    <div class="sb-group"><div class="sb-group-title">General</div>
+      <button class="sb-link" data-section="prezentare"><span data-icon="home"></span>Prezentare</button>
+      <button class="sb-link" data-section="cabinete"><span data-icon="building"></span>Cabinete</button>
+    </div>
+    <div class="sb-group"><div class="sb-group-title">Cabinet activ</div>
+      <button class="sb-link" data-section="pacienti"><span data-icon="users"></span>Pacienți</button>
+      <button class="sb-link" data-section="psihologi"><span data-icon="brain"></span>Psihologi</button>
+      <button class="sb-link" data-section="asistenti"><span data-icon="clipboard"></span>Asistenți contabili</button>
+    </div>
+    <div class="sb-group"><div class="sb-group-title">Documente</div>
+      <button class="sb-link" data-section="baza"><span data-icon="database"></span>Baza de date</button>
+    </div>
+    <div class="sb-footer"><span class="avatar sm">EM</span><div><div class="nm">Elena Marinescu</div><div class="rl">Manager clinică</div></div></div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <button class="sb-toggle" data-icon="menu"></button>
+      <div class="crumbs"></div>
+      <div class="top-actions">
+        <button class="btn-icon" data-goto="alerte" title="Alerte"><span data-icon="bell"></span><i class="dot"></i></button>
+        <button class="btn-icon" data-goto="setari" data-icon="settings" title="Setări"></button>
+        <span class="avatar sm" data-goto="date-clinica" title="Date clinică" style="cursor:pointer">EM</span>
+      </div>
+    </header>
+    <div class="content">
+      <section class="sec" id="sec-prezentare" data-title="Prezentare">
+        <div class="sec-head"><div><h1>Bună, Elena</h1><div class="sub" id="pz-sub"></div></div></div>
+        <div id="v-prezentare"></div>
+      </section>
+      <section class="sec" id="sec-cabinete" data-title="Cabinete">
+        <div class="sec-head"><div><h1>Cabinete</h1><div class="sub">Locațiile clinicii și statusul lor</div></div>
+          <div class="actions"><button class="btn btn-primary" id="cab-add"><span data-icon="plus"></span>Adaugă cabinet</button></div></div>
+        <div id="v-cabinete"></div>
+      </section>
+      <section class="sec" id="sec-pacienti" data-title="Pacienți">
+        <div class="sec-head"><div><h1>Pacienți</h1><div class="sub cab-name"></div></div>
+          <div class="actions"><button class="btn btn-primary" id="pac-add"><span data-icon="user-plus"></span>Pacient nou</button></div></div>
+        <div id="v-pacienti"></div>
+      </section>
+      <section class="sec" id="sec-psihologi" data-title="Psihologi">
+        <div class="sec-head"><div><h1>Psihologi</h1><div class="sub cab-name"></div></div>
+          <div class="actions"><button class="btn btn-primary" id="psi-add"><span data-icon="user-plus"></span>Invită psiholog</button></div></div>
+        <div id="v-psihologi"></div>
+      </section>
+      <section class="sec" id="sec-asistenti" data-title="Asistenți contabili">
+        <div class="sec-head"><div><h1>Asistenți contabili</h1><div class="sub cab-name"></div></div>
+          <div class="actions"><button class="btn btn-primary" id="asi-add"><span data-icon="user-plus"></span>Invită asistent</button></div></div>
+        <div id="v-asistenti"></div>
+      </section>
+      <section class="sec" id="sec-baza" data-title="Baza de date">
+        <div class="sec-head"><div><h1>Baza de date</h1><div class="sub">Documentele întregii clinici, pe categorii</div></div></div>
+        <div id="v-baza"></div>
+      </section>
+      <section class="sec" id="sec-alerte" data-title="Alerte">
+        <div class="sec-head"><div><h1>Alerte</h1><div class="sub cab-name"></div></div></div>
+        <div id="v-alerte"></div>
+      </section>
+      <section class="sec" id="sec-date-clinica" data-title="Date clinică">
+        <div class="sec-head"><div><h1>Date clinică</h1><div class="sub">Datele firmei, folosite pe documentele generate</div></div>
+          <div class="actions"><button class="btn btn-outline" id="clin-edit"><span data-icon="edit"></span>Editează</button></div></div>
+        <div id="v-clinica"></div>
+      </section>
+      <section class="sec" id="sec-setari" data-title="Setări">
+        <div class="sec-head"><div><h1>Setări</h1><div class="sub">Preferințe de afișare</div></div></div>
+        <div id="v-setari"></div>
+      </section>
+    </div>
+  </div>
+</div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/manager-lists.js"></script>
+<script src="assets/js/manager-docs.js"></script>
+<script src="assets/js/manager.js"></script>
+</body>
+</html>

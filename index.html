@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SanoPsi — platformă pentru cabinete de psihologie</title>
+<meta name="description" content="Demo de prezentare SanoPsi: evidența cabinetului de psihologie, de la fișa de evaluare la planul de intervenție. Date fictive.">
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="stylesheet" href="assets/css/landing.css">
+</head>
+<body class="landing">
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="logo">SanoPsi</a>
+    <nav class="nav-links"><a href="#functionalitati">Funcționalități</a><a href="#roluri">Roluri</a><a href="#tehnologie">Tehnologie</a></nav>
+    <a href="#roluri" class="btn btn-primary">Intră în demo</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero wrap">
+  <div class="hero-copy">
+    <span class="eyebrow">Demo interactiv · date fictive</span>
+    <h1>Platforma care ține evidența cabinetului de psihologie, de la fișa de evaluare la planul de intervenție</h1>
+    <p>SanoPsi aduce într-un singur loc cabinetele, echipa, dosarele pacienților și documentele lor, cu alerte automate de valabilitate și planuri de intervenție generate cu ajutorul AI.</p>
+    <div class="cta"><a href="#roluri" class="btn btn-primary btn-lg">Intră în demo</a><a href="#functionalitati" class="btn btn-outline btn-lg">Vezi funcționalitățile</a></div>
+  </div>
+  <div class="mock" aria-hidden="true">
+    <div class="m-side"><b>SanoPsi</b><i class="on"></i><i></i><i></i><i></i><i></i></div>
+    <div class="m-main">
+      <div class="m-top"><span></span><em></em></div>
+      <div class="m-kpis"><div><small>Pacienți activi</small><b>26</b></div><div><small>Documente expirate</small><b class="r">5</b></div><div><small>PIP în lucru</small><b>8</b></div></div>
+      <div class="m-table">
+        <div class="m-row h"><span></span><span></span><span></span></div>
+        <div class="m-row"><span>Munteanu David</span><span>Fișă evaluare</span><u class="ok">Valabil</u></div>
+        <div class="m-row"><span>Ardelean Sofia</span><span>Scrisoare</span><u class="warn">Expiră în 12 zile</u></div>
+        <div class="m-row"><span>Lazăr Ana-Maria</span><span>Fișă evaluare</span><u class="bad">Expirat</u></div>
+        <div class="m-row"><span>Oprea Luca</span><span>PIP-2026-105</span><u class="ok">Draft</u></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats wrap">
+  <div><b>3</b><span>roluri de utilizator</span></div><div><b>6</b><span>tipuri de documente</span></div>
+  <div><b>PDF</b><span>generat automat</span></div><div><b>Alerte</b><span>de valabilitate</span></div>
+</section>
+
+<section class="sect wrap" id="functionalitati">
+  <div class="sect-head"><h2>Tot ce are nevoie un cabinet, într-un singur loc</h2><p>Funcționalități gândite pentru fluxul real al unei clinici de psihologie.</p></div>
+  <div class="features">
+    <article class="feat"><span data-icon="building"></span><h3>Cabinete multiple</h3><p>Administrează mai multe locații, fiecare cu echipa, programul și pacienții proprii.</p></article>
+    <article class="feat"><span data-icon="folder"></span><h3>Dosarul pacientului</h3><p>Fișe, scrisori medicale, teste, prestări și planuri de intervenție, într-un dosar unic.</p></article>
+    <article class="feat"><span data-icon="file-text"></span><h3>Fișa de evaluare + PDF</h3><p>Completare digitală ghidată și generare automată de PDF, gata de arhivat sau tipărit.</p></article>
+    <article class="feat"><span data-icon="sparkles"></span><h3>PIP / FOP / FCD cu AI</h3><p>Obiective și itemi propuși de AI în fundal, pe care psihologul îi validează și îi ajustează.</p></article>
+    <article class="feat"><span data-icon="bell"></span><h3>Alerte și zile de naștere</h3><p>Documente expirate sau care expiră curând, plus zilele de naștere ale pacienților.</p></article>
+    <article class="feat"><span data-icon="swap"></span><h3>Transfer între colegi</h3><p>Preia temporar pacienții unui coleg pe o perioadă stabilită, fără a pierde istoricul.</p></article>
+    <article class="feat"><span data-icon="database"></span><h3>Baza de date documente</h3><p>Căutare și filtrare după categorie, pacient sau cabinet, pentru asistentul contabil.</p></article>
+    <article class="feat"><span data-icon="settings"></span><h3>Securitate</h3><p>Editarea profilului în doi pași, CNP mascat și acces strict pe rol.</p></article>
+  </div>
+</section>
+
+<section class="sect alt" id="roluri"><div class="wrap">
+  <div class="sect-head"><h2>Alege un rol și explorează</h2><p>Fiecare rol vede doar ce are nevoie. Datele sunt fictive, nimic nu se salvează.</p></div>
+  <div class="roles">
+    <article class="role"><span class="role-ico" data-icon="building" data-size="26"></span><h3>Manager clinică</h3>
+      <ul><li>Vede tabloul de bord al clinicii</li><li>Administrează cabinete, psihologi și asistenți</li><li>Urmărește alertele de valabilitate</li><li>Programează transferuri de pacienți</li></ul>
+      <a class="btn btn-primary w-100" href="manager.html">Intră ca Manager</a></article>
+    <article class="role"><span class="role-ico" data-icon="brain" data-size="26"></span><h3>Psiholog</h3>
+      <ul><li>Lucrează în dosarele propriilor pacienți</li><li>Completează fișe de evaluare și generează PDF</li><li>Construiește PIP, FOP și FCD cu AI</li><li>Primește alerte și zile de naștere</li></ul>
+      <a class="btn btn-primary w-100" href="psiholog.html">Intră ca Psiholog</a></article>
+    <article class="role"><span class="role-ico" data-icon="database" data-size="26"></span><h3>Asistent contabil</h3>
+      <ul><li>Încarcă documentele pacienților</li><li>Caută în baza de date după categorie</li><li>Verifică scrisorile și prestările</li><li>Descarcă documentele necesare</li></ul>
+      <a class="btn btn-primary w-100" href="asistent.html">Intră ca Asistent</a></article>
+  </div>
+</div></section>
+
+<section class="sect wrap" id="flux">
+  <div class="sect-head"><h2>Cum funcționează</h2></div>
+  <ol class="flow">
+    <li><b>1</b><h3>Clinica își creează contul</h3><p>Se înregistrează firma și persoana de contact.</p></li>
+    <li><b>2</b><h3>Adaugă cabinete și invită echipa</h3><p>Psihologii și asistenții primesc acces pe rol.</p></li>
+    <li><b>3</b><h3>Psihologii lucrează în dosare</h3><p>Evaluări, teste și planuri de intervenție.</p></li>
+    <li><b>4</b><h3>Asistentul încarcă documentele</h3><p>Totul rămâne căutabil și la zi.</p></li>
+  </ol>
+</section>
+
+<section class="sect alt" id="tehnologie"><div class="wrap">
+  <div class="sect-head"><h2>Tehnologie</h2><p>Aplicația reală rulează pe o fundație robustă; acest demo este un site static.</p></div>
+  <div class="chips"><span class="chip">Django 5</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Celery</span><span class="chip">ReportLab (PDF)</span><span class="chip">Nginx + Gunicorn</span><span class="chip">Docker</span><span class="chip">AI asincron</span></div>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap">SanoPsi — demo de prezentare. Toate datele sunt fictive. © <span id="yr">2026</span></div></footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+document.querySelectorAll("[data-icon]").forEach(function(e){e.innerHTML=Demo.icon(e.dataset.icon,+e.dataset.size||22)});
+document.getElementById("yr").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

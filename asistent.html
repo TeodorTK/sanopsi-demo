@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SanoPsi Demo · Asistent contabil</title>
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="stylesheet" href="assets/css/asistent.css">
+</head>
+<body class="app">
+<div id="demo-banner"></div>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="sb-brand">SanoPsi</div>
+    <div class="sb-group"><div class="sb-group-title">General</div>
+      <button class="sb-link" data-section="pacienti"><span data-icon="users"></span>Pacienți</button>
+      <button class="sb-link" data-section="psihologi"><span data-icon="brain"></span>Psihologi</button>
+    </div>
+    <div class="sb-group"><div class="sb-group-title">Documente</div>
+      <button class="sb-link" data-section="baza"><span data-icon="database"></span>Baza de date</button>
+    </div>
+    <div class="sb-footer"><span class="avatar sm" id="sb-av">CD</span><div><div class="nm" id="sb-nm">Carmen Dobre</div><div class="rl">Asistent contabil</div></div></div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <button class="sb-toggle" data-icon="menu" aria-label="Meniu"></button>
+      <div class="crumbs"></div>
+      <div class="top-actions">
+        <button class="btn-icon" data-goto="alerte" aria-label="Alerte"><span data-icon="bell"></span><i class="dot"></i></button>
+        <button class="btn-icon" data-goto="setari" data-icon="settings" aria-label="Setări"></button>
+        <span class="avatar sm" data-goto="profil" id="top-av" style="cursor:pointer">CD</span>
+      </div>
+    </header>
+    <div class="content">
+      <section class="sec" id="sec-pacienti" data-title="Pacienți">
+        <div id="pac-list">
+          <div class="sec-head"><div><h1>Pacienți</h1><div class="sub" id="pac-sub"></div></div>
+            <div class="actions"><button class="btn btn-primary" id="pac-new"><span data-icon="user-plus"></span>Pacient nou</button></div></div>
+          <div class="toolbar">
+            <label class="search"><span data-icon="search"></span><input id="pac-q" placeholder="Caută pacient..."></label>
+            <select class="select" id="pac-ps"></select>
+            <select class="select" id="pac-st"><option value="">Toate statusurile</option><option value="activ">Activ</option><option value="inactiv">Inactiv</option></select>
+          </div>
+          <div id="pac-table"></div>
+        </div>
+        <div id="pac-dosar" class="hide"></div>
+      </section>
+      <section class="sec" id="sec-psihologi" data-title="Psihologi">
+        <div class="sec-head"><div><h1>Psihologi</h1><div class="sub">Psihologii cabinetului tău</div></div></div>
+        <div id="ps-table"></div>
+      </section>
+      <section class="sec" id="sec-baza" data-title="Baza de date">
+        <div id="db-home">
+          <div class="sec-head"><div><h1>Baza de date</h1><div class="sub">Toate documentele pacienților din cabinet</div></div></div>
+          <div class="grid-3" id="db-cards"></div>
+        </div>
+        <div id="db-view" class="hide"></div>
+      </section>
+      <section class="sec" id="sec-alerte" data-title="Alerte">
+        <div class="sec-head"><div><h1>Alerte</h1><div class="sub">Documente expirate, care expiră curând sau lipsă</div></div></div>
+        <div id="al-body"></div>
+      </section>
+      <section class="sec" id="sec-setari" data-title="Setări">
+        <div class="sec-head"><div><h1>Setări</h1><div class="sub">Preferințe de afișare</div></div></div>
+        <div class="card"><div class="card-head"><h2>Afișare</h2></div><div class="card-body">
+          <p class="muted" style="margin-top:0">Mărimea interfeței</p><div class="scale-cards" id="scale-cards"></div></div></div>
+      </section>
+      <section class="sec" id="sec-profil" data-title="Profil">
+        <div class="sec-head"><div><h1>Profil</h1><div class="sub">Datele contului tău</div></div></div>
+        <div id="prof-body"></div>
+      </section>
+    </div>
+  </div>
+</div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/asistent.js"></script>
+<script src="assets/js/asistent-docs.js"></script>
+<script src="assets/js/asistent-misc.js"></script>
+<script src="assets/js/asistent-set.js"></script>
+</body>
+</html>

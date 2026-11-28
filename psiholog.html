@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SanoPsi Demo · Psiholog</title>
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="stylesheet" href="assets/css/psiholog.css">
+</head>
+<body class="app">
+<div id="demo-banner"></div>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="sb-brand">SanoPsi</div>
+    <div class="sb-group">
+      <div class="sb-group-title">Principal</div>
+      <button class="sb-link" data-section="pacienti"><span data-icon="users"></span>Pacienții mei</button>
+      <button class="sb-link" data-section="alerte"><span data-icon="bell"></span>Alerte<span class="count" id="ps-alert-count">0</span></button>
+    </div>
+    <div class="sb-group">
+      <div class="sb-group-title">Setări</div>
+      <button class="sb-link" data-section="transfer"><span data-icon="swap"></span>Transfer</button>
+      <button class="sb-link" data-section="afisare"><span data-icon="eye"></span>Afișare</button>
+      <button class="sb-link" data-section="profil"><span data-icon="user"></span>Profil</button>
+    </div>
+    <div class="sb-footer"><span class="avatar sm">AP</span><div><div class="nm">Andreea Pop</div><div class="rl">Psiholog · Cabinet Central</div></div></div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <button class="sb-toggle" data-icon="menu"></button>
+      <div class="crumbs"></div>
+      <div class="top-actions">
+        <button class="btn-icon" data-goto="alerte" aria-label="Alerte"><span data-icon="bell"></span><i class="dot"></i></button>
+        <button class="btn-icon" data-goto="setari" data-icon="settings" aria-label="Setări"></button>
+        <span class="avatar sm">AP</span>
+      </div>
+    </header>
+    <div class="content">
+      <section class="sec" id="sec-pacienti" data-title="Pacienții mei">
+        <div id="ps-list">
+          <div class="sec-head"><div><h1>Pacienții mei</h1><div class="sub" id="ps-list-sub"></div></div></div>
+          <div class="flex gap-8 mb-16 ps-filters">
+            <label class="search"><span data-icon="search"></span><input id="ps-q" type="search" placeholder="Caută pacient…"></label>
+            <select class="select ps-sel" id="ps-status"><option value="">Toate statusurile</option><option value="activ">Activ</option><option value="inactiv">Inactiv</option></select>
+          </div>
+          <div id="ps-table"></div>
+        </div>
+        <div id="ps-dosar" class="hide"></div>
+      </section>
+
+      <section class="sec" id="sec-alerte" data-title="Alerte">
+        <div class="sec-head"><div><h1>Alerte</h1><div class="sub">Documente expirate, care expiră curând sau lipsă, și zile de naștere</div></div></div>
+        <div id="ps-alerte"></div>
+      </section>
+
+      <section class="sec" id="sec-setari" data-title="Setări"></section>
+
+      <section class="sec" id="sec-transfer" data-title="Transfer">
+        <div class="sec-head"><div><h1>Transfer pacienți</h1><div class="sub">Predă temporar pacienții unui coleg din cabinet, pentru o perioadă</div></div></div>
+        <div class="card mb-16"><div class="card-body" id="ps-tr-wiz"></div></div>
+        <div class="card"><div class="card-head"><h2>Transferurile mele</h2></div><div id="ps-tr-list"></div></div>
+      </section>
+
+      <section class="sec" id="sec-afisare" data-title="Afișare">
+        <div class="sec-head"><div><h1>Afișare</h1><div class="sub">Alege dimensiunea interfeței</div></div></div>
+        <div class="grid-3" id="ps-scale"></div>
+      </section>
+
+      <section class="sec" id="sec-profil" data-title="Profil">
+        <div class="sec-head"><div><h1>Profil</h1><div class="sub">Datele tale de contact și semnătura din documente</div></div><div class="actions" id="ps-prof-act"></div></div>
+        <div id="ps-profil"></div>
+      </section>
+    </div>
+  </div>
+</div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/psiholog.js"></script>
+<script src="assets/js/psiholog-dosar.js"></script>
+<script src="assets/js/psiholog-fise.js"></script>
+<script src="assets/js/psiholog-pip.js"></script>
+<script src="assets/js/psiholog-misc.js"></script>
+<script>PS.init();</script>
+</body>
+</html>
